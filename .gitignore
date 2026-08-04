@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.vite/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Logs and editor settings
+*.log
+.DS_Store
+.vscode/
+.idea/
